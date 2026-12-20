@@ -1,0 +1,3 @@
+Row count of jobs.db: 200
+SHA-256 of jobs.db:
+51f7c39f63ef90b4cf7c0f85ca78d540d03beb930378f7247bd058daf5e2c99b  jobs.db
